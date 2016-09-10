@@ -8,3 +8,11 @@ http://blog.codeonion.com/2015/11/25/creating-a-new-opencv-project-in-android-st
 4. actualizar gradle de opencv para que haga match a las versiones de API qu se tiene en el proyecto inicial
 5. sdk 14, 19 - download (No es necesario solo en el caso en que no se cambie gradle.build)
 6. copiar libs del sdk de opencv en sdk/native/libs y renombrar a jniLibs
+
+
+
+----
+Instalando Tesseract 
+1. ndk https://developer.android.com/ndk/downloads/index.html
+2. SET path con el NDK
+3. 
