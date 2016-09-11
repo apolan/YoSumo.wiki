@@ -15,4 +15,8 @@ http://blog.codeonion.com/2015/11/25/creating-a-new-opencv-project-in-android-st
 Instalando Tesseract 
 1. ndk https://developer.android.com/ndk/downloads/index.html
 2. SET path con el NDK
-3. 
+3. Bajar el Tesseract del proyecto de github
+4. Compilar el tess-two
+5. Agregar el gradle al proyeto
+6. Agregarlo como modulo al proyecto
+   
